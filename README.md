@@ -2,7 +2,7 @@
 
 Portal comunitário de Marvel Multiverse RPG: sistema para Foundry VTT, ferramentas e acesso às duas aventuras.
 
-## Primeira versão — v0.1.0
+## Versão atual — v0.1.1
 
 - Charactermancer: https://charactermancer.multiverse-d616.com.br/
 - Iconic Item Mancer: https://rodrigosinistro.github.io/iconic-item-mancer-site/
@@ -11,6 +11,13 @@ Portal comunitário de Marvel Multiverse RPG: sistema para Foundry VTT, ferramen
 - Sistema Foundry VTT v14: https://github.com/rodrigosinistro/multiverse-D616
 
 A versão publicada do sistema é vinculada à página /releases/latest do GitHub para evitar uma versão fixa desatualizada. O Manifest URL segue o README do sistema.
+
+## Recursos e materiais de RPG
+
+- [Quick-Start — Thunderbolts (PDF oficial)](https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_Quick-Start_With_Thunderbolts_Adventure_20250718.pdf)
+- [Site oficial Marvel Multiverse RPG](https://www.marvel.com/rpg#masthead-5)
+- [Fuzzy on the Details](https://www.fuzzyonthedetails.com/)
+- [Dados Virtuais D616](https://d616.ruleplaying.com/)
 
 ## Teste local
 

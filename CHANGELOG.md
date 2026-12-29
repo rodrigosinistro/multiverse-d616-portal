@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.1.1 — 2026-12-29
+
+- Nova seção de recursos: Quick-Start Thunderbolts (PDF), site oficial da Marvel, Fuzzy on the Details e Dados Virtuais D616.
+- Link de navegação para a seção e ajuste de menu para telas intermediárias.
+
 ## v0.1.0 — 2026-12-28
 
 - Primeira versão responsiva do portal Multiverse D616.
