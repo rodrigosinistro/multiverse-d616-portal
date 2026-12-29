@@ -2,7 +2,7 @@
 
 Portal comunitário de Marvel Multiverse RPG: sistema para Foundry VTT, ferramentas e acesso às duas aventuras.
 
-## Versão atual — v0.1.1
+## Versão atual — v0.1.2
 
 - Charactermancer: https://charactermancer.multiverse-d616.com.br/
 - Iconic Item Mancer: https://rodrigosinistro.github.io/iconic-item-mancer-site/

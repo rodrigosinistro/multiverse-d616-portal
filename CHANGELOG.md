@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.2 — 2026-12-29
+
+- Links externos passam a abrir em uma nova aba ou janela, mantendo a navegação interna na mesma página.
+
 ## v0.1.1 — 2026-12-29
 
 - Nova seção de recursos: Quick-Start Thunderbolts (PDF), site oficial da Marvel, Fuzzy on the Details e Dados Virtuais D616.
