@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090c14">
+  <meta name="description" content="Portal comunitário Multiverse D616: sistema para Foundry VTT, ferramentas de criação e mesas de Marvel Multiverse RPG.">
+  <meta property="og:title" content="Multiverse D616 — Portal">
+  <meta property="og:description" content="Explore o sistema, crie personagens e acesse nossas aventuras.">
+  <meta property="og:type" content="website">
+  <title>Multiverse D616 — Portal</title>
+  <link rel="icon" href="./assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="#inicio" aria-label="Multiverse D616, início">
+        <span class="brand-mark" aria-hidden="true">D<span>616</span></span>
+        <span class="brand-name">MULTIVERSE<span>D616</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false"><span class="menu-bars" aria-hidden="true"></span><span>Menu</span></button>
+      <nav id="navigation" class="navigation" aria-label="Navegação principal">
+        <a href="#ferramentas">Ferramentas</a>
+        <a href="#aventuras">Aventuras</a>
+        <a href="#sistema">Sistema Foundry</a>
+        <a href="#comunidade">Comunidade</a>
+      </nav>
+      <a class="header-link" href="https://github.com/rodrigosinistro/multiverse-D616">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+      <img src="./assets/multiverse.webp" class="hero-art" alt="" fetchpriority="high" width="1600" height="900">
+      <div class="hero-shade"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-content">
+          <p class="hero-kicker"><span class="signal"></span> Portal de Marvel Multiverse RPG</p>
+          <h1 id="hero-title">Infinitos universos.<br><span>Incontáveis histórias.</span></h1>
+          <p class="hero-desc">Seu ponto de partida para criar heróis, explorar nossas campanhas e levar o Multiverse D616 à sua mesa de RPG.</p>
+          <div class="actions">
+            <a class="button primary" href="#aventuras">Acessar as aventuras <span aria-hidden="true">→</span></a>
+            <a class="button ghost" href="#ferramentas">Explorar ferramentas</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-edge" aria-hidden="true"></div>
+    </section>
+
+    <div class="wrap content">
+      <section id="ferramentas" class="section" aria-labelledby="tools-title">
+        <div class="section-head">
+          <div>
+            <h2 id="tools-title">Ferramentas do multiverso</h2>
+            <p>Prepare seus personagens e equipamentos antes de entrar em cena.</p>
+          </div>
+        </div>
+        <div class="tools-grid">
+          <article class="tool-card character">
+            <div class="tool-top">
+              <span class="tool-icon person-icon" aria-hidden="true"><i></i></span>
+              <span class="tool-type">Criação de personagens</span>
+            </div>
+            <h3>Charactermancer</h3>
+            <p>Escolha Rank, atributos, origens, ocupações, traços, tags e poderes. Crie seu herói e prepare a ficha para a mesa.</p>
+            <a href="https://charactermancer.multiverse-d616.com.br/" class="card-link">Criar personagem <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="tool-card item">
+            <div class="tool-top">
+              <span class="tool-icon item-icon" aria-hidden="true"><i></i></span>
+              <span class="tool-type">Criação de equipamentos</span>
+            </div>
+            <h3>Iconic Item Mancer</h3>
+            <p>Crie e personalize itens icônicos, escolhendo os poderes e efeitos que os tornam únicos no seu universo.</p>
+            <a href="https://rodrigosinistro.github.io/iconic-item-mancer-site/" class="card-link">Criar equipamento <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section id="aventuras" class="section" aria-labelledby="adventure-title">
+        <div class="section-head">
+          <div>
+            <h2 id="adventure-title">Nossas aventuras</h2>
+            <p>Escolha sua campanha e acesse a mesa no Foundry VTT.</p>
+          </div>
+        </div>
+        <div class="campaign-grid">
+          <article class="campaign-card genesis">
+            <div class="campaign-cover">
+              <img src="./assets/genesis.webp" alt="" loading="lazy" width="1100" height="619">
+              <div class="campaign-gradient"></div>
+              <span class="universe"><span></span> Universo 716</span>
+            </div>
+            <div class="campaign-body">
+              <p class="campaign-server">Heroes VTT</p>
+              <h3>Gênesis-X</h3>
+              <p>Uma equipe de jovens heróis encara ameaças extraordinárias e descobre o que significa proteger seu próprio universo.</p>
+              <a class="button campaign-button" href="https://heroes.multiverse-d616.com.br/join">Acessar Heroes VTT <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="campaign-card shield">
+            <div class="campaign-cover">
+              <img src="./assets/initiative.webp" alt="" loading="lazy" width="1100" height="619">
+              <div class="campaign-gradient"></div>
+              <span class="universe"><span></span> Universo 816</span>
+            </div>
+            <div class="campaign-body">
+              <p class="campaign-server">S.H.I.E.L.D.</p>
+              <h3>Projeto Iniciativa <span>Protocolo: Trono Quebrado</span></h3>
+              <p>Uma unidade de heróis é chamada para operações especiais em um cenário de conspirações, ação e decisões que mudam o jogo.</p>
+              <a class="button campaign-button" href="https://shield.multiverse-d616.com.br/join">Acessar S.H.I.E.L.D. <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="sistema" class="section" aria-labelledby="system-title">
+        <div class="system-panel">
+          <div class="system-intro">
+            <p class="system-compat"><span class="signal"></span> Compatível com Foundry VTT v14</p>
+            <h2 id="system-title">Multiverse D616<br><span>para sua mesa.</span></h2>
+            <p>Uma implementação comunitária de Marvel Multiverse RPG para Foundry VTT, com recursos integrados para agilizar e enriquecer suas sessões.</p>
+            <ul class="features">
+              <li>Fichas de personagens, NPCs e veículos</li>
+              <li>HUD de combate e controle de ações</li>
+              <li>Compêndios e automações de poderes</li>
+              <li>Assistentes de criação e diagnóstico</li>
+            </ul>
+            <div class="actions system-actions">
+              <a class="button primary" href="https://github.com/rodrigosinistro/multiverse-D616/releases/latest">Versão publicada <span aria-hidden="true">↗</span></a>
+              <a class="button ghost" href="https://github.com/rodrigosinistro/multiverse-D616">Repositório</a>
+            </div>
+          </div>
+          <div class="install-panel">
+            <h3>Instale no Foundry VTT</h3>
+            <ol>
+              <li>No Setup do Foundry, acesse <strong>Game Systems</strong>.</li>
+              <li>Selecione <strong>Install System</strong> e cole o Manifest URL abaixo.</li>
+              <li>Confirme a instalação e use o sistema em um novo mundo.</li>
+            </ol>
+            <label for="manifest">Manifest URL</label>
+            <div class="manifest-row">
+              <input id="manifest" type="text" value="https://raw.githubusercontent.com/rodrigosinistro/multiverse-D616/main/system.json" readonly spellcheck="false" aria-describedby="copy-status">
+              <button id="copy-manifest" class="button small" type="button">Copiar</button>
+            </div>
+            <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+            <div class="doc-links">
+              <a href="https://github.com/rodrigosinistro/multiverse-D616#readme">Documentação <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/rodrigosinistro/multiverse-D616/blob/main/CHANGELOG.md">Changelog <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/rodrigosinistro/multiverse-D616/issues">Reportar problema <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="comunidade" class="community" aria-labelledby="community-title">
+        <div>
+          <h2 id="community-title">Conecte-se ao multiverso</h2>
+          <p>Acompanhe o projeto e compartilhe suas ideias com Rodrigo Sinistro.</p>
+        </div>
+        <div class="actions">
+          <a class="button ghost" href="https://www.instagram.com/sinistro_rpg/">Instagram <span aria-hidden="true">↗</span></a>
+          <a class="button ghost" href="mailto:sinistrorpg@gmail.com">Contato <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div>
+        <a class="brand" href="#inicio">
+          <span class="brand-mark" aria-hidden="true">D<span>616</span></span>
+          <span class="brand-name">MULTIVERSE<span>D616</span></span>
+        </a>
+        <p class="credit">Projeto comunitário desenvolvido por Rodrigo Sinistro.</p>
+      </div>
+      <div class="footer-meta">
+        <p>Projeto de fãs, não oficial e sem afiliação com Marvel ou Disney. Marcas e personagens pertencem aos seus respectivos titulares. Consulte os livros oficiais para as regras do RPG.</p>
+        <p>Portal v0.1.0 · <a href="https://github.com/rodrigosinistro/multiverse-D616">Créditos do sistema</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
