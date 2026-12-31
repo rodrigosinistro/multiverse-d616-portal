@@ -2,10 +2,10 @@
 
 Portal comunitário de Marvel Multiverse RPG: sistema para Foundry VTT, ferramentas e acesso às duas aventuras.
 
-## Versão atual — v0.1.2
+## Versão atual — v0.1.3
 
 - Charactermancer: https://charactermancer.multiverse-d616.com.br/
-- Iconic Item Mancer: https://rodrigosinistro.github.io/iconic-item-mancer-site/
+- Iconic Item Mancer: https://iconicitem.multiverse-d616.com.br/
 - Heroes VTT — Gênesis-X (Universo 716): https://heroes.multiverse-d616.com.br/join
 - S.H.I.E.L.D. — Projeto Iniciativa, Protocolo: Trono Quebrado (Universo 816): https://shield.multiverse-d616.com.br/join
 - Sistema Foundry VTT v14: https://github.com/rodrigosinistro/multiverse-D616

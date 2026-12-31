@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.3 — 2026-12-31
+
+- Link do Iconic Item Mancer atualizado para o subdomínio próprio com HTTPS.
+
 ## v0.1.2 — 2026-12-29
 
 - Links externos passam a abrir em uma nova aba ou janela, mantendo a navegação interna na mesma página.
