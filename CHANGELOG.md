@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.4 — 2027-01-01
+
+- Adicionado o Headquarters Mancer à seção de ferramentas, com acesso ao subdomínio próprio via HTTPS em nova aba.
+- Grade de ferramentas ajustada para três cards no desktop e layout responsivo em telas menores.
+- README atualizado com os acessos rápidos; histórico de versões mantido no CHANGELOG.
+
 ## v0.1.3 — 2026-12-31
 
 - Link do Iconic Item Mancer atualizado para o subdomínio próprio com HTTPS.
